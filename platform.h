@@ -19,4 +19,5 @@
 #define SENSOR_HCSR04_DEBUG                     // Comment out to stop printing every ping
 #define SYSTEM_WIFI_DEBUG                       // Comment out to stop debugging WIFI connection attempts
 #define SYSTEM_MQTT_DEBUG                       // Comment out to stop debugging MQTT interactions
+#define SYSTEM_MESSAGE_DEBUG
 #endif // PLATFORM_H
