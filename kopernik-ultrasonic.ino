@@ -36,6 +36,9 @@
   #define SENSOR_ULTRASONIC_TRIG_PIN 21    // Printed TX
   #define SENSOR_ULTRASONIC_ECHO_PIN 20    // Printed RX
   // No battery on this board
+#elif defined(ARDUINO_FIOT02) // Frugal IoT v0.2 board
+  #define SENSOR_ULTRASONIC_TRIG_PIN 4    // Printed TX
+  #define SENSOR_ULTRASONIC_ECHO_PIN 2    // Printed RX
 #else
   #error "Under Tools > Board pick Nologo ESP32C3 Super Mini, or LOLIN C3 Mini for the C3 OLED 72x40 board"
 #endif
